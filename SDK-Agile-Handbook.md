@@ -1,3 +1,5 @@
+**This is a draft document. Thus please take all the following points with a pinch of salt as they require further discussion.**
+
 # Introduction
 
 This page hosts SDK team's Agile handbook.
