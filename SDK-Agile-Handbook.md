@@ -1,5 +1,25 @@
 **This is a draft document. Thus please take all the following points with a pinch of salt as they require further discussion.**
 
+`
+No to scrum
+Yes to sort-of-kanban
+Issues need to go through Analysis Ongoing
+No need for sharp distinction between issues and stories. We use issues. Users will not be bothered about rigid templates. We refine issues, not users.
+Required:
+Definition of Ready
+Simple description required (not necessarily As-As-I-Want-So-That)
+Acceptance criteria required (necessary to define the ultimate objective/desired final state: the “What”)
+Required actionable items (helpful to define how to get to the final state - the “How”/technical plan)
+Issues should not be reopened (e.g. regressions ARE no warrant to reopen an issue) or pushed back to previous stages - unless while doing work new things are discovered that require further discussion/design
+Story points are good exercise to better ourselves at estimating work
+Releases
+On HOLD
+Principles:
+Do Just Enough to satisfy acceptance criteria
+If It Ain’t On The Board, It Ain’t Being Done
+Exceptions are granted for micro-fixes (informally)
+`
+
 # Introduction
 
 This page hosts SDK team's Agile handbook.
