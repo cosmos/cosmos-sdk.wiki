@@ -1,4 +1,4 @@
-# Cosmos Hub 1 Upgrade Instructions
+# Instructions
 
 The following document describes the necessary steps involved that a full node
 must take in order to upgrade from `cosmoshub-1` to `cosmoshub-2`.
