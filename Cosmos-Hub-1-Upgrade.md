@@ -1,7 +1,9 @@
 # Instructions
 
 The following document describes the necessary steps involved that a full node
-must take in order to upgrade from `cosmoshub-1` to `cosmoshub-2`.
+must take in order to upgrade from `cosmoshub-1` to `cosmoshub-2`. The Cosmos team
+will post an official updated genesis file, but it is recommended that validators
+execute the following instructions in order to verify the resulting genesis file.
 
 ## Preliminary
 
@@ -91,7 +93,9 @@ now require the v0.34.0 release of the SDK.
    ```
 
 4. The exported genesis state generated in step (2) must now be modified to
-include the agreed upon parameter changes in the governance proposal.
+include the agreed upon parameter changes in the governance proposal(s). Note, it
+is recommended to review the script to make sure all agreed upon parameters exist
+and are modified as expected.
 
 ```
 $ python contrib/export/v0.33.x-to-v0.34.0.py cosmoshub_1_genesis_export.json \
