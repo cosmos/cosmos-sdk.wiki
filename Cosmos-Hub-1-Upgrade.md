@@ -63,11 +63,11 @@ fixed in a hotfix release v0.33.2 (`dba33693`). (skip this step if you already h
    $ gaiad export --for-zero-height --height=500000 > cosmoshub_1_genesis_export.json
    ```
 
-   * Verify the SHA256 of the generated export file
+   * Verify the SHA256 of the (sorted) generated export file
 
    ```shell
-   $ shasum -a 256 cosmoshub_1_genesis_export.json
-   6a48b3c57f8a4b72cd963062ffece1f822fa32b8a8cd4e73a02a02fd41c00b5f  cosmoshub_1_genesis_export.json
+   $ jq -S -c -M '' cosmoshub_1_genesis_export.json | shasum -a 256
+   470de0ef2f6d3dac0c6d24cb00bcb55f9866f66a89958cc29f00dd15250bf534  cosmoshub_1_genesis_export.json
    ```
 
 3. At this point you now have a valid exported genesis state. All further steps
@@ -106,14 +106,14 @@ and are modified as expected.
 
 ```
 $ python contrib/export/v0.33.x-to-v0.34.0.py cosmoshub_1_genesis_export.json \
-  --chain-id=cosmoshub-2 --start-time=2019-04-22T17:00:00Z > genesis.json
+  --chain-id=cosmoshub-2 --start-time=2019-04-22T17:00:00Z | jq -S -c -M '' > genesis.json
 ```
 
 Verify the SHA256 of the final genesis JSON:
 
 ```
 $ sha256sum genesis.json
-74ad479da31bf2365010635ef667fb2c85fd2e82a899f219898c63b941275bbb  genesis.json
+1e349fb39b85f7707ee78d39879f9d5d61f4d30f67980bb0bf07bd35b2f8bf30  genesis.json
 ```
 
 5. Reset state
