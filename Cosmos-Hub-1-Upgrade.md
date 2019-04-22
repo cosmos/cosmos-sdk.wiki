@@ -64,32 +64,32 @@ fixed in a hotfix release v0.33.2 (`dba33693`). (skip this step if you already h
    ```
 
 3. At this point you now have a valid exported genesis state. All further steps
-now require the v0.34.0 release of the SDK.
+now require the v0.34.1 release of the SDK.
 
-   * Checkout and install the v0.34.0 release
+   * Checkout and install the v0.34.1 release
 
    ```shell
-   $ git checkout v0.34.0; make install
+   $ git checkout v0.34.1; make install
    ```
 
    * Verify the binary versions
 
    ```shell
    $ gaiacli version --long
-   cosmos-sdk: 0.34.0
-   git commit: 0f7877c23b407e24e56056469e90fe6b8a78d84c
+   cosmos-sdk: 0.34.1
+   git commit: b85371ae512da9b0f035587ea977d728ff5fdfdc
    vendor hash: b0ee613acca9a3a572b558d0481ec7baa008f732431392af81db3555c92c8dd7
    build tags: netgo ledger
-   go version go1.12.1 darwin/amd64
+   go version go1.12 linux/amd64
    ```
 
    ```shell
    $ gaiad version --long
-   cosmos-sdk: 0.34.0
-   git commit: 0f7877c23b407e24e56056469e90fe6b8a78d84c
+   cosmos-sdk: 0.34.1
+   git commit: b85371ae512da9b0f035587ea977d728ff5fdfdc
    vendor hash: b0ee613acca9a3a572b558d0481ec7baa008f732431392af81db3555c92c8dd7
    build tags: netgo ledger
-   go version go1.12.1 darwin/amd64
+   go version go1.12 linux/amd64
    ```
 
 4. The exported genesis state generated in step (2) must now be modified to
