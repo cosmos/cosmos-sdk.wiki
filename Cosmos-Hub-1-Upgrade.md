@@ -67,7 +67,7 @@ fixed in a hotfix release v0.33.2 (`dba33693`). (skip this step if you already h
 
    ```shell
    $ shasum -a 256 cosmoshub_1_genesis_export.json
-   TODO  cosmoshub_1_genesis_export.json
+   6a48b3c57f8a4b72cd963062ffece1f822fa32b8a8cd4e73a02a02fd41c00b5f  cosmoshub_1_genesis_export.json
    ```
 
 3. At this point you now have a valid exported genesis state. All further steps
