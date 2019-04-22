@@ -109,6 +109,13 @@ $ python contrib/export/v0.33.x-to-v0.34.0.py cosmoshub_1_genesis_export.json \
   --chain-id=cosmoshub-2 --start-time=2019-04-22T17:00:00Z > genesis.json
 ```
 
+Verify the SHA256 of the final genesis JSON:
+
+```
+$ sha256sum genesis.json
+74ad479da31bf2365010635ef667fb2c85fd2e82a899f219898c63b941275bbb  genesis.json
+```
+
 5. Reset state
 
 ```
