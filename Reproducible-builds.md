@@ -35,7 +35,7 @@ If you want to use KVM:
 
 ```sh
 cd gitian-build
-bin/make-base-vm --arch i386
+bin/make-base-vm --arch amd64
 ```
 
 Download `go`:
