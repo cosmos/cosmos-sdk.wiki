@@ -52,7 +52,7 @@ Build:
 
 ```sh
 bin/gbuild $SDK_REPO/cmd/gaia/contrib/gitian-descriptors/gitian-linux.yml \
-  --commit cosmos-sdk=v0.34.3
+  --commit cosmos-sdk=8f580605ff7766bf372e91ea959749304362b879
 ```
 
 Sign (replace `quadrispro@gmail.com` with your GPG identity):
