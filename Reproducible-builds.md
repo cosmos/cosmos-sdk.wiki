@@ -26,7 +26,7 @@ git clone https://github.com/devrandom/gitian-builder
 If you're using Docker:
 
 ```sh
-cd gitian-build
+cd gitian-builder
 bin/make-base-vm --docker --suite bionic --arch amd64
 export USE_DOCKER=1
 ```
