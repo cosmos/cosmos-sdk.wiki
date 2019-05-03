@@ -34,7 +34,7 @@ export USE_DOCKER=1
 If you want to use KVM:
 
 ```sh
-cd gitian-build
+cd gitian-builder
 bin/make-base-vm --arch amd64
 ```
 
