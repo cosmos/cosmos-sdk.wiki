@@ -6,53 +6,24 @@ Make sure your system satisfy minimum requisites as outlined in https://github.c
 
 All the following instructions have been tested on *Ubuntu 18.04.2 LTS* with *docker 18.06.1-ce*
 
-## Clone repos
+If you are on Mac OS X, make sure you have aliased `gdate` as `date` before running the build script:
 
-Checkout `alessio/reproducible-builds`, e.g.:
-
-```sh
-git clone -b alessio/reproducible-builds git@github.com:cosmos/cosmos-sdk.git
-export SDK_REPO=`pwd`/cosmos-sdk
+```
+alias date=gdate
 ```
 
-Clone `gitian`:
+## Build
 
-```sh
-git clone https://github.com/devrandom/gitian-builder
+Build Linux binaries:
+
+```
+bash cmd/gaia/contrib/gitian-build.sh linux
 ```
 
-## Prepare a build image
+Build Mac OS X binaries:
 
-If you're using Docker:
-
-```sh
-cd gitian-builder
-bin/make-base-vm --docker --suite bionic --arch amd64
-export USE_DOCKER=1
 ```
-
-If you want to use KVM:
-
-```sh
-cd gitian-builder
-bin/make-base-vm --arch amd64
-```
-
-Download `go`:
-
-```sh
-mkdir inputs
-gopkg=go1.12.4.linux-amd64.tar.gz ; \
-curl -L https://dl.google.com/go/$gopkg > inputs/$gopkg
-```
-
-## Build and sign
-
-Build:
-
-```sh
-bin/gbuild $SDK_REPO/cmd/gaia/contrib/gitian-descriptors/gitian-linux.yml \
-  --commit cosmos-sdk=8f580605ff7766bf372e91ea959749304362b879
+bash cmd/gaia/contrib/gitian-build.sh osx
 ```
 
 Sign (replace `quadrispro@gmail.com` with your GPG identity):
