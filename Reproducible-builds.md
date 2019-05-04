@@ -17,13 +17,13 @@ alias date=gdate
 Build Linux binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh linux
+bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone}
 ```
 
 Build Mac OS X binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh osx
+bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
 ```
 
 Sign (replace `quadrispro@gmail.com` with your GPG identity):
