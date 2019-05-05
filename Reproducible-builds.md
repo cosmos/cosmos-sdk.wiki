@@ -35,7 +35,6 @@ bin/gsign -p 'gpg --detach-sign --armor' -d sigs/ \
   $SDK_REPO/cmd/gaia/contrib/gitian-descriptors/gitian-linux.yml
 ```
 
-
 At the end of the procedure, you should have produced two files in `dist/`:
 
 ```
@@ -44,3 +43,22 @@ total 32
 -rw-rw-r-- 1 alessio alessio 24746 May  3 00:20 gaia-0.34.3-build.assert
 -rw-rw-r-- 1 alessio alessio   862 May  3 00:20 gaia-0.34.3-build.assert.asc
 ```
+
+# Troubleshooting
+
+## Docker gitian-target container cannot be killed
+
+The issue is due to a relatively recent kernel apparmor change, [see here](https://github.com/moby/moby/issues/36809#issuecomment-379325713) for more information on a potential mitigation for the issue.
+
+On Ubuntu 18.04, when the container hangs and `docker` is unable to kill it you can try to use `pkill`:
+
+```
+sudo pkill containerd-shim
+docker system prune
+```
+
+# References
+
+* https://github.com/golang/go/issues/16860
+* https://wiki.debian.org/ReproducibleBuilds
+* https://docs.docker.com/engine/security/apparmor/
