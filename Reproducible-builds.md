@@ -62,4 +62,5 @@ docker system prune
 * https://github.com/golang/go/issues/16860
 * https://github.com/golang/go/issues/22491
 * https://wiki.debian.org/ReproducibleBuilds
+* https://salsa.debian.org/go-team/packages/dh-golang/blob/master/lib/Debian/Debhelper/Buildsystem/golang.pm
 * https://docs.docker.com/engine/security/apparmor/
