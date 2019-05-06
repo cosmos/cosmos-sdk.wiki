@@ -4,12 +4,12 @@
 
 Make sure your system satisfy minimum requisites as outlined in https://github.com/devrandom/gitian-builder#prerequisites
 
-All the following instructions have been tested on *Ubuntu 18.04.2 LTS* with *docker 18.06.1-ce*
+All the following instructions have been tested on *Ubuntu 18.04.2 LTS* with *docker 18.06.1-ce*.
 
-If you are on Mac OS X, make sure you have aliased `gdate` as `date` before running the build script:
+If you are on Mac OS X, make sure you have prepended your `PATH` environment variable with GNU coreutils's path before running the build script:
 
 ```
-alias date=gdate
+export PATH=/usr/local/opt/coreutils/libexec/gnubin/:$PATH
 ```
 
 ## Build
