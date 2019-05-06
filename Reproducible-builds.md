@@ -19,6 +19,10 @@ git clone -b alessio/reproducible-builds \
   git@github.com:cosmos/cosmos-sdk && cd cosmos-sdk
 ```
 
+You should use absolute paths in the following commands.
+
+The target folder DIST is by default `gitian-build-$(date +%Y-%m-%d-%H%M%S)`, can be overridden using the `-d DIRNAME` parameter in the build command.
+
 Build Linux binaries:
 
 ```
@@ -34,13 +38,13 @@ bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
 Sign (replace `quadrispro@gmail.com` with your GPG identity):
 
 ```
-mkdir sigs/ ; \
+cd ${DIST} ; mkdir sigs/ ; \
 bin/gsign -p 'gpg --detach-sign --armor' -d sigs/ \
-  -s quadrispro@gmail.com --release gaia-0.34.3 \
+  -s quadrispro@gmail.com --release=gaia-0.34.3 \
   $SDK_REPO/cmd/gaia/contrib/gitian-descriptors/gitian-linux.yml
 ```
 
-At the end of the procedure, you should have produced two files in `dist/`:
+At the end of the procedure, you should have produced two files in `DIST`:
 
 ```
 $ ls -l sigs/gaia-0.34.3/quadrispro@gmail.com/
