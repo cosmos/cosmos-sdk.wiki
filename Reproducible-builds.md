@@ -15,7 +15,7 @@ alias date=gdate
 ## Build
 
 ```
-git clone -b alessio/reproducible-builds git@github.com:cosmos/cosmos-sdk
+git clone -b alessio/reproducible-builds git@github.com:cosmos/cosmos-sdk && cd cosmos-sdk
 ```
 
 Build Linux binaries:
