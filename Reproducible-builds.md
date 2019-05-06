@@ -1,5 +1,7 @@
 # This page is WIP
 
+This page contains all instructions required to build and sign reproducible Gaia binaries for Linux, Mac OS X, and Windows.
+
 ## Prerequisites
 
 Make sure your system satisfy minimum requisites as outlined in https://github.com/devrandom/gitian-builder#prerequisites
