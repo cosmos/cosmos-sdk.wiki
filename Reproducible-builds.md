@@ -51,24 +51,9 @@ drwxrwxr-x 3 alessio alessio 4.0K May  7 17:53 0.34.3-147-g7999a5fb-windows
 
 Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage:
 
-```
-$ ./cmd/gaia/contrib/gitian-build.sh -h
-Usage: gitian-build.sh [-h] GOOS GIT_REPO
-Launch a gitian build from the local clone of cosmos-sdk available at GIT_REPO.
+## Signatures upload
 
-  Options:
-   -h               display this help and exit
-   -d DIRNAME       set working directory name and skip gitian-builder download
-   -s IDENTITY      sign build as IDENTITY
-
-If a GPG identity is supplied via the -s flag, the build will be signed and verified.
-The signature will be saved in 'gaia.sigs/'. An alternative output directory
-for signatures can be supplied via the environment variable $GAIA_SIGS.
-
-The default signing command used to sign the build is 'gpg --detach-sign'.
-An alternative signing command can be supplied via the environment
-variable $SIGN_COMMAND.
-```
+Once signatures are generated, they could be uploaded to a dedicated repository with a structure similar to https://github.com/alessio/gaia.sigs.
 
 # Troubleshooting
 
