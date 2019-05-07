@@ -34,13 +34,13 @@ bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone}
 Build Mac OS X (darwin) binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
+bash cmd/gaia/contrib/gitian-build.sh darwin ${cosmos_sdk_local_clone}
 ```
 
 Build Windows binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
+bash cmd/gaia/contrib/gitian-build.sh windows ${cosmos_sdk_local_clone}
 ```
 
 If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
