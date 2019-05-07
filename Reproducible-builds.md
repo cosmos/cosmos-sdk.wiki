@@ -59,17 +59,22 @@ total 32
 ```
 
 Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage:
+
 ```
-alessio@bangalter:~/work/cosmos-sdk$ ./cmd/gaia/contrib/gitian-build.sh -h
+$ ./cmd/gaia/contrib/gitian-build.sh -h
 Usage: gitian-build.sh [-h] GOOS GIT_REPO
 Launch a gitian build from the local clone of cosmos-sdk available at GIT_REPO.
 
   Options:
    -h               display this help and exit
-   -d DIRNAME       set working directory name
+   -d DIRNAME       set working directory name and skip gitian-builder download
    -s IDENTITY      sign build as IDENTITY
 
-The default signing command used to sign the build is 'gpg --detach-sign --armor'.
+If a GPG identity is supplied via the -s flag, the build will be signed and verified.
+The signature will be saved in 'gaia.sigs/'. An alternative output directory
+for signatures can be supplied via the environment variable $GAIA_SIGS.
+
+The default signing command used to sign the build is 'gpg --detach-sign'.
 An alternative signing command can be supplied via the environment
 variable $SIGN_COMMAND.
 ```
