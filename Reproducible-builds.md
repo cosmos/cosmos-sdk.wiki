@@ -14,7 +14,7 @@ If you are on Mac OS X, make sure you have prepended your `PATH` environment var
 export PATH=/usr/local/opt/coreutils/libexec/gnubin/:$PATH
 ```
 
-## Build
+## Build and sign
 
 ```
 git clone -b alessio/reproducible-builds \
@@ -23,36 +23,55 @@ git clone -b alessio/reproducible-builds \
 
 You should use absolute paths in the following commands.
 
-The target folder DIST is by default `gitian-build-$(date +%Y-%m-%d-%H%M%S)`, can be overridden using the `-d DIRNAME` parameter in the build command.
+The target folder DIST is by default `gitian-build-${platform}`, can be overridden using the `-d DIRNAME` parameter in the build command.
 
 Build Linux binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone}
+bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone} 0.34
 ```
 
-Build Mac OS X binaries:
+Build Mac OS X (darwin) binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
+bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone} 0.34
 ```
 
-Sign (replace `quadrispro@gmail.com` with your GPG identity):
+Build Windows binaries:
 
 ```
-cd ${DIST} ; mkdir sigs/ ; \
-bin/gsign -p 'gpg --detach-sign --armor' -d sigs/ \
-  -s quadrispro@gmail.com --release=gaia-0.34.3 \
-  $SDK_REPO/cmd/gaia/contrib/gitian-descriptors/gitian-linux.yml
+bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone} 0.34
 ```
 
-At the end of the procedure, you should have produced two files in `DIST`:
+If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
 
 ```
-$ ls -l sigs/gaia-0.34.3/quadrispro@gmail.com/
+bash cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com linux ${cosmos_sdk_local_clone} 0.34
+```
+
+At the end of the procedure, you should have produced two files in the `DIST`'s `sigs` sub-directory:
+
+```
+alessio@bangalter:~/work/cosmos-sdk$ ls -l gitian-build-linux/sigs/cosmos-sdk-linux/0.34/quadrispro@gmail.com/
 total 32
--rw-rw-r-- 1 alessio alessio 24746 May  3 00:20 gaia-0.34.3-build.assert
--rw-rw-r-- 1 alessio alessio   862 May  3 00:20 gaia-0.34.3-build.assert.asc
+-rw-rw-r-- 1 alessio alessio 25367 May  7 01:52 cosmos-sdk-linux-build.assert
+-rw-rw-r-- 1 alessio alessio   862 May  7 01:52 cosmos-sdk-linux-build.assert.asc
+```
+
+Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen:
+```
+alessio@bangalter:~/work/cosmos-sdk$ ./cmd/gaia/contrib/gitian-build.sh -h
+Usage: gitian-build.sh [-h] GOOS GIT_REPO MAJ_MIN_RELEASE
+Launch a gitian build from the local clone of cosmos-sdk available at GIT_REPO.
+
+  Options:
+   -h               display this help and exit
+   -d DIRNAME       set working directory name
+   -s IDENTITY      sign build as IDENTITY
+
+The default signing command used to sign the build is 'gpg --detach-sign --armor'.
+An alternative signing command can be supplied via the environment
+variable $SIGN_COMMAND.
 ```
 
 # Troubleshooting
