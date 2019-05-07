@@ -36,7 +36,7 @@ for platform in darwin linux windows; do ./cmd/gaia/contrib/gitian-build.sh $pla
 If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
 
 ```
-./cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com all `pwd`
+for platform in darwin linux windows; do ./cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com $platform `pwd`; done
 ```
 
 At the end of the procedure, build results can be found in the `./gaia.sigs` directory:
