@@ -61,7 +61,7 @@ total 32
 Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage:
 ```
 alessio@bangalter:~/work/cosmos-sdk$ ./cmd/gaia/contrib/gitian-build.sh -h
-Usage: gitian-build.sh [-h] GOOS GIT_REPO MAJ_MIN_RELEASE
+Usage: gitian-build.sh [-h] GOOS GIT_REPO
 Launch a gitian build from the local clone of cosmos-sdk available at GIT_REPO.
 
   Options:
