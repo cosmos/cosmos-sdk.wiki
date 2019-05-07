@@ -1,4 +1,6 @@
-# This page is WIP
+# Reproducible Builds
+
+**This page is WIP**
 
 This page contains all instructions required to build and sign reproducible Gaia binaries for Linux, Mac OS X, and Windows.
 
@@ -23,39 +25,28 @@ git clone -b alessio/reproducible-builds \
 
 You should use absolute paths in the following commands.
 
-The target folder DIST is by default `gitian-build-${platform}`, can be overridden using the `-d DIRNAME` parameter in the build command.
-
-Build Linux binaries:
+The target folder DIST is by default `gitian-build`, can be overridden using the `-d DIRNAME` parameter in the build command. Run the following command to build binaries for all platforms (`darwin`, `linux`, and `windows`):
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone}
-```
-
-Build Mac OS X (darwin) binaries:
-
-```
-bash cmd/gaia/contrib/gitian-build.sh darwin ${cosmos_sdk_local_clone}
-```
-
-Build Windows binaries:
-
-```
-bash cmd/gaia/contrib/gitian-build.sh windows ${cosmos_sdk_local_clone}
+git clone -b alessio/reproducible-builds \
+  git@github.com:cosmos/cosmos-sdk && cd cosmos-sdk
+./cmd/gaia/contrib/gitian-build.sh all `pwd`
 ```
 
 If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com linux ${cosmos_sdk_local_clone}
+./cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com all `pwd`
 ```
 
-At the end of the procedure, you should have produced two files in the `DIST`'s `sigs` sub-directory:
+At the end of the procedure, build results can be found in the `./gaia.sigs` directory:
 
 ```
-alessio@bangalter:~/work/cosmos-sdk$ ls -l gitian-build-linux/sigs/cosmos-sdk-linux/0.34/quadrispro@gmail.com/
-total 32
--rw-rw-r-- 1 alessio alessio 25367 May  7 01:52 cosmos-sdk-linux-build.assert
--rw-rw-r-- 1 alessio alessio   862 May  7 01:52 cosmos-sdk-linux-build.assert.asc
+$ ls -lh gaia.sigs/
+total 12K
+drwxrwxr-x 3 alessio alessio 4.0K May  7 17:41 0.34.3-147-g7999a5fb-darwin
+drwxrwxr-x 3 alessio alessio 4.0K May  7 17:49 0.34.3-147-g7999a5fb-linux
+drwxrwxr-x 3 alessio alessio 4.0K May  7 17:53 0.34.3-147-g7999a5fb-windows
 ```
 
 Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage:
@@ -91,6 +82,8 @@ On Ubuntu 18.04, when the container hangs and `docker` is unable to kill it you 
 sudo pkill containerd-shim
 docker system prune
 ```
+
+***
 
 # References
 
