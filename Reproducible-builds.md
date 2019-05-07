@@ -58,7 +58,7 @@ total 32
 -rw-rw-r-- 1 alessio alessio   862 May  7 01:52 cosmos-sdk-linux-build.assert.asc
 ```
 
-Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen:
+Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage:
 ```
 alessio@bangalter:~/work/cosmos-sdk$ ./cmd/gaia/contrib/gitian-build.sh -h
 Usage: gitian-build.sh [-h] GOOS GIT_REPO MAJ_MIN_RELEASE
