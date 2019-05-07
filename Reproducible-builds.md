@@ -30,7 +30,7 @@ The target folder DIST is by default `gitian-build`, can be overridden using the
 ```
 git clone -b alessio/reproducible-builds \
   git@github.com:cosmos/cosmos-sdk && cd cosmos-sdk
-./cmd/gaia/contrib/gitian-build.sh all `pwd`
+for platform in darwin linux windows; do ./cmd/gaia/contrib/gitian-build.sh $platform `pwd`; done
 ```
 
 If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
