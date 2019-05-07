@@ -28,25 +28,25 @@ The target folder DIST is by default `gitian-build-${platform}`, can be overridd
 Build Linux binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone} 0.34
+bash cmd/gaia/contrib/gitian-build.sh linux ${cosmos_sdk_local_clone}
 ```
 
 Build Mac OS X (darwin) binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone} 0.34
+bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
 ```
 
 Build Windows binaries:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone} 0.34
+bash cmd/gaia/contrib/gitian-build.sh osx ${cosmos_sdk_local_clone}
 ```
 
 If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
 
 ```
-bash cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com linux ${cosmos_sdk_local_clone} 0.34
+bash cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com linux ${cosmos_sdk_local_clone}
 ```
 
 At the end of the procedure, you should have produced two files in the `DIST`'s `sigs` sub-directory:
