@@ -81,3 +81,4 @@ docker system prune
 * https://docs.docker.com/engine/security/apparmor/
 * https://go-review.googlesource.com/c/go/+/73291/
 * https://github.com/letsencrypt/boulder/wiki/Notes-on-reproducible-builds
+* https://github.com/tendermint/tendermint/issues/837#issuecomment-356660794
