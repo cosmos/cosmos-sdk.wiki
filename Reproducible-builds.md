@@ -18,38 +18,39 @@ export PATH=/usr/local/opt/coreutils/libexec/gnubin/:$PATH
 
 ## Build and sign
 
+Make sure you clone cosmos-sdk's `alessio/reproducible-branch`:
 ```
-git clone -b alessio/reproducible-builds \
-  git@github.com:cosmos/cosmos-sdk && cd cosmos-sdk
+git clone -b alessio/reproducible-builds git@github.com:cosmos/cosmos-sdk
 ```
 
-You should use absolute paths in the following commands.
-
-The target folder DIST is by default `gitian-build`, can be overridden using the `-d DIRNAME` parameter in the build command. Run the following command to build binaries for all platforms (`darwin`, `linux`, and `windows`):
+Run the following command to launch a build for `linux` and sign the final build report (replace `quadrispro@gmail.com` with the GPG identity you want to sign the report with):
 
 ```
-git clone -b alessio/reproducible-builds \
-  git@github.com:cosmos/cosmos-sdk && cd cosmos-sdk
+cd cosmos-sdk/
+./cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com linux `pwd`
+```
+
+The above command generates two directories in the current working directory:
+* `gitian-build-linux` containing the `gitian-builder` clone used to drive the build process.
+* `gaia.sigs` containing the signed build report.
+
+Replace `linux` with `darwin` or `windows` to run builds for Mac OS X and Windows respectively.
+Run the following command to build binaries for all platforms (`darwin`, `linux`, and `windows`):
+
+```
+cd cosmos-sdk/
 for platform in darwin linux windows; do ./cmd/gaia/contrib/gitian-build.sh $platform `pwd`; done
 ```
 
-If you want to generate a signed build, just pass your GPG user via the flag `-s`, e.g.:
+If you want to generate unsigned builds, just remove the option `-s` from the command line:
 
 ```
-for platform in darwin linux windows; do ./cmd/gaia/contrib/gitian-build.sh -s quadrispro@gmail.com $platform `pwd`; done
+./cmd/gaia/contrib/gitian-build.sh linux `pwd`
 ```
 
 At the end of the procedure, build results can be found in the `./gaia.sigs` directory:
 
-```
-$ ls -lh gaia.sigs/
-total 12K
-drwxrwxr-x 3 alessio alessio 4.0K May  7 17:41 0.34.3-147-g7999a5fb-darwin
-drwxrwxr-x 3 alessio alessio 4.0K May  7 17:49 0.34.3-147-g7999a5fb-linux
-drwxrwxr-x 3 alessio alessio 4.0K May  7 17:53 0.34.3-147-g7999a5fb-windows
-```
-
-Refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage:
+Please refer to the `cmd/gaia/contrib/gitian-build.sh`'s help screen for further information on its usage.
 
 ## Signatures upload
 
