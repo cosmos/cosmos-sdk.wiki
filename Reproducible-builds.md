@@ -82,3 +82,4 @@ docker system prune
 * https://go-review.googlesource.com/c/go/+/73291/
 * https://github.com/letsencrypt/boulder/wiki/Notes-on-reproducible-builds
 * https://github.com/tendermint/tendermint/issues/837#issuecomment-356660794
+* https://salsa.debian.org/go-team/compiler/golang/tree/debian/1.12.4-1
