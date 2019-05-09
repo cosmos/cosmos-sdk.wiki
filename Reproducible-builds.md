@@ -1,7 +1,3 @@
-# Reproducible Builds
-
-**This page is WIP**
-
 This page contains all instructions required to build and sign reproducible Gaia binaries for Linux, Mac OS X, and Windows.
 
 ## Prerequisites
