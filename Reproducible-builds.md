@@ -14,7 +14,7 @@ export PATH=/usr/local/opt/coreutils/libexec/gnubin/:$PATH
 
 ## Build and sign
 
-Make sure you clone cosmos-sdk's `alessio/reproducible-branch`:
+Make sure you clone cosmos-sdk's `alessio/reproducible-builds`:
 ```
 git clone -b alessio/reproducible-builds git@github.com:cosmos/cosmos-sdk
 ```
