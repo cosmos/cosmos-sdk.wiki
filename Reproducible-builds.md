@@ -70,6 +70,7 @@ docker system prune
 # References
 
 * https://github.com/cosmos/cosmos-sdk/pull/4262
+* https://github.com/golang/go/issues/26074
 * https://github.com/golang/go/issues/16860
 * https://github.com/golang/go/issues/22491
 * https://wiki.debian.org/ReproducibleBuilds
