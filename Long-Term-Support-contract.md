@@ -18,3 +18,5 @@ When upgrading from X.Y to X.1+1:
 When upgrading from X+ to X+1:
 
 Expect new features, extensive code refactors, new state machine.
+
+# Comments
