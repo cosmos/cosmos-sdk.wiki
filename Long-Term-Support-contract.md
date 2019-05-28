@@ -6,7 +6,7 @@ When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are intro
 
 When upgrading from X.Y to X.Y+1:
 
-* State machine doesn't break unless for bug fixes which state-machine breaking changes are required. 
+* State machine may break when severe bug fixes are required. 
 * No guarantee is provided for REST interfaces. REST interfaces inputs/outputs may change.
 * New features may be added and shall be maintained under the same contract conditions.
   * New APIs may be introduced
