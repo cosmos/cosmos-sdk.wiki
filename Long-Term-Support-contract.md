@@ -1,22 +1,35 @@
 ```
-vMAJ.MIN.PATCH
+v<MAJOR>.<MINOR>.<PATCH>
 ```
 
-When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are introduced. Changes aim to just fix minor bugs, typos, etc.
+## Patch releases 
 
-When upgrading from X.Y to X.Y+1:
+When upgrading from X.Y.Z to X.Y.Z+1:
 
-* Pre-existing APIs never change i.e. broken APIs are *not* retired either, new ones are released to replace them. Docs updated accordingly (with plenty of warnings and disclaimers)
+* nothing breaks 
+* no new features are introduced. 
+* changes aim to just fix minor bugs, typos, etc.
+
+## Minor releases
+
+When upgrading from X.Y.Z to X.Y+1.0:
+
+* Pre-existing APIs never change _i.e._ broken APIs are *not* retired either, new ones are released to replace them. 
 * CLI pre-existing commands inputs/outputs don't break, i.e. new flags can be added, not removed.
 * State machine may break when severe bug fixes are required. 
 * No guarantee is provided for REST interfaces. REST interfaces inputs/outputs may change.
+* Docs updated accordingly (with plenty of warnings and disclaimers)
 * New features may be added and shall be maintained under the same contract conditions.
   * New APIs may be introduced
   * New CLI commands may be added.
   * Pre-existing commands may be shipped with new additional flags.
 
-When upgrading from X to X+1:
+## Major releases
 
-Expect new features, extensive code refactors, new state machine.
+When upgrading from X.Y.Z to X+1.0.0:
+
+* New features for both the SDK and client interfaces (CLI and REST)
+* Extensive code refactors
+* Breaking state machine and API changes
 
 # Comments
