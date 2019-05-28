@@ -9,9 +9,9 @@ When upgrading from X.Y to X.1+1:
 * State machines do never break
 * No guarantee is provided for REST interfaces. REST interfaces inputs/outputs may change at any time.
 * New features may be added and shall be maintained under the same contract conditions.
- * New APIs may be introduced
- * New CLI commands may be added.
- * Pre-existing commands may be shipped with new additional flags.
+  * New APIs may be introduced
+  * New CLI commands may be added.
+  * Pre-existing commands may be shipped with new additional flags.
 * Old APIs never change i.e. broken APIs are *not* retired either, new ones are released to replace them. Docs updated accordingly (with plenty of warnings and disclaimers)
 * CLI pre-existing commands inputs/outputs don't break, i.e. new flags can be added, not removed.
 
