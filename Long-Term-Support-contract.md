@@ -2,11 +2,11 @@
 vMAJ.MIN.PATCH
 ```
 
-When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are introduced. Changes aim to just fix bugs.
+When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are introduced. Changes aim to just fix minor bugs, typos, etc.
 
 When upgrading from X.Y to X.Y+1:
 
-* State machines do never break
+* State machine doesn't break unless for bug fixes which state-machine breaking changes are required. 
 * No guarantee is provided for REST interfaces. REST interfaces inputs/outputs may change at any time.
 * New features may be added and shall be maintained under the same contract conditions.
   * New APIs may be introduced
