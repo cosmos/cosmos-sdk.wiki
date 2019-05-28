@@ -2,7 +2,7 @@
 vMAJ.MIN.PATCH
 ```
 
-When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are introduced. Changes introduced break nothing, just fix bugs.
+When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are introduced. Changes aim to just fix bugs.
 
 When upgrading from X.Y to X.1+1:
 
