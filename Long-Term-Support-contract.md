@@ -7,7 +7,7 @@ When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are intro
 When upgrading from X.Y to X.1+1:
 
 * State machines do never break
-* No guarantee is provided for REST interfaces. REST interfaces inputs/outputs always change.
+* No guarantee is provided for REST interfaces. REST interfaces inputs/outputs may change at any time.
 * New features may be added and shall be maintained under the same contract conditions.
  * New APIs may be introduced
  * New CLI commands may be added.
