@@ -4,7 +4,7 @@ vMAJ.MIN.PATCH
 
 When upgrading from X.Y.Z to X.Y.Z+1, nothing breaks - no new features are introduced. Changes aim to just fix bugs.
 
-When upgrading from X.Y to X.1+1:
+When upgrading from X.Y to X.Y+1:
 
 * State machines do never break
 * No guarantee is provided for REST interfaces. REST interfaces inputs/outputs may change at any time.
@@ -15,7 +15,7 @@ When upgrading from X.Y to X.1+1:
 * Old APIs never change i.e. broken APIs are *not* retired either, new ones are released to replace them. Docs updated accordingly (with plenty of warnings and disclaimers)
 * CLI pre-existing commands inputs/outputs don't break, i.e. new flags can be added, not removed.
 
-When upgrading from X+ to X+1:
+When upgrading from X to X+1:
 
 Expect new features, extensive code refactors, new state machine.
 
