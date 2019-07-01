@@ -33,4 +33,9 @@ When upgrading from X.Y.Z to X+1.0.0:
 * Extensive code refactors
 * Breaking state machine and API changes
 
+# Porting guide
+
+Clients will be provided with extensive documentation on how to update their code from an LTS release to the next one.
+
+
 # Comments
