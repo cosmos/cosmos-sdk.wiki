@@ -1,3 +1,1 @@
-Index of contents follow:
-
-* [[SDK Agile|SDK Agile]]
+[[Architecture Design Process|Architecture Design Process]]
