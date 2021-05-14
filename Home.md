@@ -1,1 +1,1 @@
-[[Architecture Design Process|Architecture Design Process]]
+[[Architecture Design Process]]
