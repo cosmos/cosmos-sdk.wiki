@@ -16,3 +16,5 @@ The currently active working groups are:
 * Module Wiring
 * x/auth, x/bank and vesting re-design
 * Protobuf golang v2 migration and codegen
+
+If you would like to participate more actively in one of these discussions, please leave a comment in a relevant issue or discussion thread.
