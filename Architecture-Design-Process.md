@@ -11,7 +11,7 @@ The meeting invite list is closed, but open to invitation and guest appearances 
 Working groups are chartered to focus on specific complex architecture areas. They are intended to be a lightweight self-organizing group of people that meets regularly for several weeks until they have aligned on a design to share with the broader SDK community. Working groups will generally be connected with one or more existing GitHub issues or discussions and/or an active ADR or CIP. They should report back progress on design to the relevant issue or discussion threads.
 
 The currently active working groups are:
-* Consensus Fees
+* Consensus Fees ([#8224](https://github.com/cosmos/cosmos-sdk/discussions/8224), [#8929](https://github.com/cosmos/cosmos-sdk/discussions/8929))
 * Gov/Group Module Alignment
 * Module Wiring
 * x/auth, x/bank and vesting re-design
