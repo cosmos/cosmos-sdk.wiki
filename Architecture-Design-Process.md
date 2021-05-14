@@ -12,9 +12,9 @@ Working groups are chartered to focus on specific complex architecture areas. Th
 
 The currently active working groups are:
 * Consensus Fees ([#8224](https://github.com/cosmos/cosmos-sdk/discussions/8224), [#8929](https://github.com/cosmos/cosmos-sdk/discussions/8929))
-* Gov/Group Module Alignment
-* Module Wiring
-* x/auth, x/bank and vesting re-design
-* Protobuf golang v2 migration and codegen
+* Gov/Group Module Alignment ([#9066](https://github.com/cosmos/cosmos-sdk/discussions/9066))
+* Module Wiring ([#9182](https://github.com/cosmos/cosmos-sdk/discussions/9182))
+* x/auth, x/bank and vesting re-design ([#9336](https://github.com/cosmos/cosmos-sdk/issues/9336))
+* Protobuf golang v2 migration and codegen ([#7488](https://github.com/cosmos/cosmos-sdk/issues/7488))
 
 If you would like to participate more actively in one of these discussions, please comment in one of the issue or discussion threads linked above.
