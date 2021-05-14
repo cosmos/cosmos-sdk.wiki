@@ -1,0 +1,25 @@
+# Architecture Review Calls
+
+The Cosmos SDK Core Team hosts bi-weekly Architecture Review calls on alternating Fridays at 4pm CET / 10am ET / 7am PT.  These calls are an opportunity to discuss pending ADR's and host architectural conversations that warrant a longer discussion.
+
+The meeting invite list is closed, but open to invitation and guest appearances from contributors working on important pieces of the SDK.
+
+Notes are take on HackMD, and are archived here for wider visibility:
+- [2021.04.22 HackMD](https://hackmd.io/FIbJihXeSA-L4_jUehYe-g)
+  - **Agenda Items:** Remove ServiceMsg TypeURLs from ADR-031, Gov & Group Module aligment, ADR-040 SMT based storage, Epoched Staking, Hooks, ADR33 anti-reentry mechanism & app/module wiring
+- [2021.04.09 HackMD](https://hackmd.io/eUmSGgJFQ9akClmNtphyBw?view)
+  - **Agenda Items:** Gas Fee Framework, pulling in tm-db, discuss snapshotting hooks, x/gov & x/group alignment
+- [2021.03.26 HackMD](https://hackmd.io/GbXm-C-aR_GxcWrT0TWjaw?view)
+  - **Agenda Items:** ADR33, Min/Fixed Fees, DID updates, Rosetta Future, Technical Debt Refactoring, Module Readiness Checklists
+- [2021.03.12 HackMD](https://hackmd.io/qjogzekARI2imNqjr2-54w?view)
+  - **Agenda Items:** Keys discussion, Decimals in bank, TxBuilder UX (ADR031), QA Checklists, Performance Regressions
+- [2021.02.26 HackMD](https://hackmd.io/Y80EV8FHQtaBJwGmmQ_hoQ?view)
+  - **Agenda Items:** v0.42.4 Blockers, ADR Epoched Staking, ADR041 (in-place store migrations), Consensus Min Fees, Old ADRs review (Arb Signature, WASM based light client, modular server), DID Module & Group Module intersection
+- [2021.02.12 HackMD](https://hackmd.io/yYIOaR2QQjauAOBdZOxIAQ?view)
+  - **Agenda Items:** Gas-floor, Moving off gogoproto, Bank Refactor unsafe API, Tendermint event issue, Gov Split Votes
+- [2021.01.29 HackMD](https://hackmd.io/CIusfoNYS2u99zBMm-8LNA?view)
+  - **Agenda Items:** Discussion on `SIGN_MODE_TEXTUAL`, ADR028 (Public Key Addresses), ADR038 (State Listening), Rosetta API Balance Tracking Feature, Bank Module refactoring
+- [2021.01.15 HackMD](https://hackmd.io/8f0Y-a4tSgeKTLO0eYWWcA?view)
+  - **Agenda Items:** ADR028 Follow-ups, Group Module walkthrough, RFCs to improve ADR process, Gov Split Votes review, Fee distribution spec (slashing)
+- [2020.12.18 HackMD](https://hackmd.io/Xl62thQZRtiZlk3V1GO5qg?view)
+  - **Agenda Items:** ADR038, ADR033 (inter module communication), Stargate update, x/bank, group module in SDK, proto v2 learnings
