@@ -1,6 +1,10 @@
 Notes are take on HackMD, and are archived here for wider visibility:
+- [2021.04.04 HackMD](https://hackmd.io/hDXDo2vKTqKJLJlij2SkSg)
+  - **Agenda Items:** Meta Transactions support, Bank Module fund movement events, ADR043 NFT Module, ADR040 (use prefix instead of multistory)
 - [2021.05.21 HackMD](https://hackmd.io/0SPw3slBT9SrwuIEe42mAQ)
+  - **Agenda Items:** Updating module specs to align with ADR031, ADR036 Implementation & follow-ups, Typed Events, Gov deposits issue, ADR040, Module Hooks, Standardize Bank Module Funds Movement Events
 - [2021.05.07 HackMD](https://hackmd.io/DkC39KuuQTi0iMBQ-b9Isw)
+  - **Agenda Items:** Change sdk.Msg.GetSigners() return type, `SIGN_MODE_TEXTUAL`, Custom Protobuf service codeine, ADR033 Router
 - [2021.04.22 HackMD](https://hackmd.io/FIbJihXeSA-L4_jUehYe-g)
   - **Agenda Items:** Remove ServiceMsg TypeURLs from ADR-031, Gov & Group Module aligment, ADR-040 SMT based storage, Epoched Staking, Hooks, ADR33 anti-reentry mechanism & app/module wiring
 - [2021.04.09 HackMD](https://hackmd.io/eUmSGgJFQ9akClmNtphyBw?view)
