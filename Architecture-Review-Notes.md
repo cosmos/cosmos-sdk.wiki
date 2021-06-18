@@ -3,7 +3,9 @@ The Cosmos SDK Core Team hosts bi-weekly Architecture Review calls on alternatin
 The meeting invite list is closed, but open to invitation and guest appearances from contributors working on important pieces of the SDK.
 
 Notes are take on HackMD, and are archived here for wider visibility:
-- [2021.04.04 HackMD](https://hackmd.io/hDXDo2vKTqKJLJlij2SkSg)
+- [2021.06.18 HackMD](https://hackmd.io/6zdha7FTTuiIjgViJ4BJEw)
+  - **Agenda Items:** x/bank denom metadata, ADR-043 NFT Module, x/gov & x/group Alignment, Meta Transactions support, ADR-33 and ADR-34, Protobuf versioning
+- [2021.06.04 HackMD](https://hackmd.io/hDXDo2vKTqKJLJlij2SkSg)
   - **Agenda Items:** Meta Transactions support, Bank Module fund movement events, ADR043 NFT Module, ADR040 (use prefix instead of multistory)
 - [2021.05.21 HackMD](https://hackmd.io/0SPw3slBT9SrwuIEe42mAQ)
   - **Agenda Items:** Updating module specs to align with ADR031, ADR036 Implementation & follow-ups, Typed Events, Gov deposits issue, ADR040, Module Hooks, Standardize Bank Module Funds Movement Events
