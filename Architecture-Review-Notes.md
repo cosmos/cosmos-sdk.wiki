@@ -3,6 +3,8 @@ The Cosmos SDK Core Team hosts bi-weekly Architecture Review calls on alternatin
 The meeting invite list is closed, but open to invitation and guest appearances from contributors working on important pieces of the SDK.
 
 Notes are take on HackMD, and are archived here for wider visibility:
+- [2021.07.02 HackMD](https://hackmd.io/_SwQNUtOQACEEz3Xhp9aaQ)
+  - **Agenda Items:** Typed Events, ADR-043 NFT Module, Storage and SMT State Commitments, App Module Wiring
 - [2021.06.18 HackMD](https://hackmd.io/6zdha7FTTuiIjgViJ4BJEw)
   - **Agenda Items:** x/bank denom metadata, ADR-043 NFT Module, x/gov & x/group Alignment, Meta Transactions support, ADR-33 and ADR-34, Protobuf versioning
 - [2021.06.04 HackMD](https://hackmd.io/hDXDo2vKTqKJLJlij2SkSg)
