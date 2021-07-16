@@ -16,7 +16,6 @@ The currently active working groups are:
 * Module Wiring ([#9182](https://github.com/cosmos/cosmos-sdk/discussions/9182))
 * x/auth, x/bank and vesting re-design ([#9336](https://github.com/cosmos/cosmos-sdk/issues/9336))
 * Protobuf golang v2 migration and codegen ([#7488](https://github.com/cosmos/cosmos-sdk/issues/7488))
-* Offline signatures ([#7896](https://github.com/cosmos/cosmos-sdk/pull/7896))
 * NFT support for the SDK ([#9065](https://github.com/cosmos/cosmos-sdk/discussions/9065))
 
 If you would like to participate more actively in one of these discussions, please comment in one of the issue or discussion threads linked above.
