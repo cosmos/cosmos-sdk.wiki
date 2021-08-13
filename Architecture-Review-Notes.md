@@ -3,6 +3,8 @@ The Cosmos SDK Core Team hosts bi-weekly Architecture Review calls on alternatin
 The meeting invite list is closed, but open to invitation and guest appearances from contributors working on important pieces of the SDK.
 
 Notes are take on HackMD, and are archived here for wider visibility:
+- [2021.08.13 HackMD](https://hackmd.io/n7xr5crMQ3KdAFQWeH5DwA)
+  - **Agenda Items:** Tendermint v0.35 Key Migration, Deprecate x/params, Decide about future of sdk.Dec, Event History / Event Hooks, Protobuf Guidelines
 - [2021.07.30 HackMD](https://hackmd.io/vh9ck9qvSiaM1ivb50NWMg)
   - **Agenda Items:** Sign Mode Textual or JSON, ADR-40 Updates
 - [2021.07.16 HackMD](https://hackmd.io/v6hbH275RDOykYYAN0n-JA)
