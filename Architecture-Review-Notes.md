@@ -4,6 +4,8 @@ The meeting invite list is closed, but open to invitation and guest appearances 
 
 Notes are take on HackMD, and are archived here for wider visibility:
 
+- [2021.09.10 HackMD](https://hackmd.io/9Sx1BvcuTaWlfgjVxnMLvA)
+  - **Agenda Items:** Extend Software Upgrade Proposal Plan, Event History / Event Hooks, Tendermint / Cosmos IPLD, migration from Amino multisig
 - [2021.08.27 HackMD](https://hackmd.io/zt7u2WMWQLaTvSVG2qdEMw)
   - **Agenda Items:** Event History / Event Hooks, Expedited Governance Proposal, ADR for Check/Deliver Tx Middleware, x/bank.Send + IBC, Decompose BaseApp into Middleware
 - [2021.08.13 HackMD](https://hackmd.io/n7xr5crMQ3KdAFQWeH5DwA)
