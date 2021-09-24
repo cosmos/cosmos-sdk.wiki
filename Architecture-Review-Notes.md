@@ -4,6 +4,8 @@ The meeting invite list is closed, but open to invitation and guest appearances 
 
 Notes are take on HackMD, and are archived here for wider visibility:
 
+- [2021.09.24 HackMD](https://hackmd.io/G722tacjQC67I3ZVkNTv6g)
+  - **Agenda Items:** Structure x/upgrade.Plan, ADR 043 Interchain Identifiers, Upgrade Determinism, Auxiliary Sign Modes, ADR-038 Implementation
 - [2021.09.10 HackMD](https://hackmd.io/9Sx1BvcuTaWlfgjVxnMLvA)
   - **Agenda Items:** Extend Software Upgrade Proposal Plan, Event History / Event Hooks, Tendermint / Cosmos IPLD, migration from Amino multisig
 - [2021.08.27 HackMD](https://hackmd.io/zt7u2WMWQLaTvSVG2qdEMw)
