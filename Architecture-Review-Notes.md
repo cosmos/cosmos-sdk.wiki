@@ -4,6 +4,7 @@ The meeting invite list is closed, but open to invitation and guest appearances 
 
 Notes are take on HackMD, and are archived here for wider visibility:
 
+- [2021.12.17 HackMD](https://hackmd.io/1-NGGWQ8SkeElQxkrwKIgA)
 - [2021.10.08 HackMD](https://hackmd.io/lZl5_2UhSEmA_Dg5z0ghUw)
   - **Agenda Items:** ADR-38 serialization and streaming, x/bank.Send to implement IBC, gRPC Query Load test, Protobuf interface codegen, ABCI++/BaseApp++
 - [2021.09.24 HackMD](https://hackmd.io/G722tacjQC67I3ZVkNTv6g)
