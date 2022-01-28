@@ -6,7 +6,7 @@ Notes are take on HackMD, and are archived here for wider visibility:
 
 - [2021.02.11 HackMD](https://hackmd.io/Ru5VZNxeQ4GWfahzxTESwg)
 - [2021.01.28 HackMD](https://hackmd.io/puCjy9rJQiK1S_TzCKt5yw)
-  Agenda Decide about Expiration in authz (now it’s required); Custom sign modes; ADR-048 a multi-tier in-protocol gas price system; Event hoooks; gov: Only burn on vetoed proposals; ORM codegen; Overview of upcoming pulsar integration/sdk.Msg changes;
+  Agenda: Decide about Expiration in authz (now it’s required); Custom sign modes; ADR-048 a multi-tier in-protocol gas price system; Event hoooks; gov: Only burn on vetoed proposals; ORM codegen; Overview of upcoming pulsar integration/sdk.Msg changes;
 - [2021.01.14 HackMD](https://hackmd.io/gJoyev6DSmqqkO667WQlGw)
   Agenda:  State sync hooks for app modules;  ABCI++/BaseApp++ updates.
 - [2021.12.17 HackMD](https://hackmd.io/1-NGGWQ8SkeElQxkrwKIgA)
