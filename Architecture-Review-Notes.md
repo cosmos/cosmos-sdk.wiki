@@ -4,7 +4,7 @@ The meeting invite list is closed, but open to invitation and guest appearances 
 
 Notes are take on HackMD, and are archived here for wider visibility:
 
-- [2021.01.14 HackMD](https://hackmd.io/puCjy9rJQiK1S_TzCKt5yw)
+- [2021.01.28 HackMD](https://hackmd.io/puCjy9rJQiK1S_TzCKt5yw)
   Agenda
 - [2021.01.14 HackMD](https://hackmd.io/gJoyev6DSmqqkO667WQlGw)
   Agenda:  State sync hooks for app modules;  ABCI++/BaseApp++ updates.
